@@ -438,5 +438,42 @@ fieldset { border: 0; padding: 0; margin: 0; }
 
 .home .hero .hero-offer,
 .home .hero .hero-offer + .lead {
-  margin-top: clamp(1.05rem, 3.2svh, 1.65rem);
+  margin-top: clamp(1.65rem, 4.5svh, 2.4rem);
+}
+.home .hero .hero-offer {
+  padding-inline-start: 1.25rem;
+  display: grid;
+  gap: .3rem;
+}
+.hero-offer li::marker { color: #e2c5a5; }
+.home .hero .lead,
+.home .hero .hero-offer,
+.home .laura-intro p:not(.eyebrow),
+.home .section p:not(.eyebrow) {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.home .laura-intro h2,
+.home .section h2 { font-size: clamp(1.55rem, 2.5vw, 2.35rem); }
+.review-grid .reference-card {
+  padding: clamp(1rem, 2vw, 1.4rem);
+}
+.review-grid .reference-card > blockquote p {
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.review-grid .reference-card h3 { font-size: 1.25rem; }
+.review-grid .reference-card details,
+.review-grid .reference-card footer { margin-top: .75rem; }
+.review-grid .reference-card summary { font-size: .9rem; }
+.reference-case { align-items: start; }
+.reference-case h2 { font-size: clamp(1.55rem, 2.6vw, 2.45rem); }
+.case-figure { width: min(100%, 500px); }
+@media (min-width: 760px) {
+  .reference-case {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+  }
+  .case-figure { justify-self: end; }
 }
