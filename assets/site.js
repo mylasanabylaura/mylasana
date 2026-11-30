@@ -28,10 +28,12 @@ if (contactForm) {
 const journey = document.querySelector('[data-journey]');
 if (journey) {
   const slides = [...journey.querySelectorAll('[data-journey-slide]')];
+  const stage = journey.querySelector('.journey-stage');
   const controls = journey.querySelector('.journey-controls');
   const status = journey.querySelector('[data-journey-status]');
   const selectors = slides.map((slide) => slide.querySelector('.journey-select'));
   let current = 0;
+  let touchStart = null;
 
   function showSlide(index) {
     current = (index + slides.length) % slides.length;
@@ -52,6 +54,28 @@ if (journey) {
       journey.querySelector('[data-journey-next]').focus({ preventScroll: true });
     });
   });
+  stage.addEventListener('touchstart', (event) => {
+    touchStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+
+  stage.addEventListener('touchcancel', () => {
+    touchStart = null;
+  }, { passive: true });
+
+  stage.addEventListener('touchend', (event) => {
+    const start = touchStart;
+    touchStart = null;
+    if (!start || event.touches.length) return;
+
+    const end = event.changedTouches[0];
+    const x = end.clientX - start.clientX;
+    const y = end.clientY - start.clientY;
+    if (Math.abs(x) < 40 || Math.abs(x) <= Math.abs(y) * 1.25) return;
+
+    if (event.cancelable) event.preventDefault();
+    showSlide(current + (x < 0 ? 1 : -1));
+  }, { passive: false });
+
   showSlide(0);
   journey.classList.add('journey-ready');
   controls.hidden = false;

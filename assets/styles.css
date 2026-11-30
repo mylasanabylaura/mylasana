@@ -45,7 +45,7 @@ img { max-width: 100%; }
 .nav-links { display: flex; align-items: center; gap: 1.35rem; }
 .nav-links a { text-decoration: none; font-size: .88rem; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--brown); }
-.menu-button { display: none; border: 1px solid var(--line); background: transparent; padding: .55rem .75rem; font: inherit; }
+.menu-button { appearance: none; color: var(--ink); display: none; border: 1px solid var(--line); background: transparent; padding: .55rem .75rem; font: inherit; }
 
 .hero {
   min-height: calc(100vh - 80px);
@@ -58,9 +58,9 @@ img { max-width: 100%; }
 .hero.compact { min-height: auto; padding-block: clamp(4rem, 8vw, 7rem); }
 .eyebrow { margin: 0 0 1rem; color: var(--brown); font-size: .78rem; font-weight: 650; letter-spacing: .18em; text-transform: uppercase; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
-h1 { margin: 0; font-size: clamp(3rem, 6.2vw, 6.5rem); line-height: .98; letter-spacing: -.06em; }
-.compact h1 { font-size: clamp(2.8rem, 5vw, 5.25rem); }
-h2 { margin: 0 0 1.2rem; font-size: clamp(2.15rem, 4vw, 4rem); line-height: 1.06; letter-spacing: -.045em; }
+h1 { margin: 0; font-size: clamp(2.45rem, 5vw, 5.25rem); line-height: .98; letter-spacing: -.06em; }
+.compact h1 { font-size: clamp(2.25rem, 4.2vw, 4.45rem); }
+h2 { margin: 0 0 1.2rem; font-size: clamp(1.85rem, 3.35vw, 3.35rem); line-height: 1.06; letter-spacing: -.045em; }
 h3 { margin: 0 0 .6rem; font-size: 1.55rem; line-height: 1.25; }
 .lead { max-width: 680px; margin: 1.8rem 0 0; color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.25rem); }
 .lead strong { color: var(--ink); }
@@ -146,7 +146,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
   .nav-row { min-height: 70px; }
   .brand-logo { width: 126px; }
   .nav-links { top: 70px; }
-  h1 { font-size: clamp(2.65rem, 14vw, 4.4rem); }
+  h1 { font-size: clamp(2.15rem, 10vw, 3.65rem); }
   .grid-2, .form-grid, .testimonial-layout { grid-template-columns: 1fr; }
   .field.full { grid-column: auto; }
   .portrait-placeholder { width: 140px; }
@@ -164,7 +164,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
   background: linear-gradient(90deg, #211813ef, #362219bb 53%, #36221922),
     #453127 url("hero-banner.jpg") center 52% / cover no-repeat;
 }
-.home .hero h1 { font-size: clamp(2.5rem, 6vw, 5.75rem); overflow-wrap: anywhere; }
+.home .hero h1 { font-size: clamp(2.15rem, 5vw, 4.8rem); overflow-wrap: anywhere; }
 .home .site-header { position: absolute; inset: 0 0 auto; background: #241b1666; color: white; backdrop-filter: none; border-color: #ffffff4d; }
 .home .site-header .brand { position: relative; isolation: isolate; margin-block: .4rem; }
 .home .site-header .brand-logo { width: clamp(112px, 13vw, 158px); }
@@ -256,7 +256,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
   padding-block: clamp(2.5rem, 5vw, 4.5rem);
 }
 .offer-hero h1 {
-  font-size: clamp(2.5rem, 4.5vw, 4.3rem);
+  font-size: clamp(2.2rem, 3.85vw, 3.75rem);
   line-height: 1.05;
   text-wrap: balance;
   overflow-wrap: normal;
@@ -336,10 +336,11 @@ fieldset { border: 0; padding: 0; margin: 0; }
 }
 .journey-photo { display: block; width: 100%; height: clamp(180px, 30vw, 360px); object-fit: cover; object-position: center 38%; }
 .journey-copy { padding: clamp(1rem, 3vw, 2rem); background: linear-gradient(155deg, var(--paper), var(--sand)); min-height: calc(100% - clamp(180px, 30vw, 360px)); }
-.journey-copy h1, .journey-copy h2 { font-size: clamp(1.65rem, 3.2vw, 3rem); line-height: 1.08; letter-spacing: -.04em; }
+.journey-copy h1, .journey-copy h2 { font-size: clamp(1.5rem, 2.85vw, 2.7rem); line-height: 1.08; letter-spacing: -.04em; }
 .journey-copy p { margin-block: .85rem 0; }
 .journey-copy h3 { margin-top: 1rem; }
 .journey-ready .journey-stage {
+  touch-action: pan-y pinch-zoom;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: min(58%, 610px);
@@ -407,4 +408,30 @@ fieldset { border: 0; padding: 0; margin: 0; }
   .journey-copy { min-height: calc(100% - 165px); }
   .journey-controls button { width: 48px; height: 48px; }
   .case-figure .button { width: 100%; text-align: center; }
+}
+
+@media (min-width: 901px) {
+  .home .site-header .brand-logo { width: 96px; }
+  .home .hero {
+    min-height: min(660px, 100svh);
+    grid-template-columns: minmax(0, 800px);
+    padding-block: 6.5rem clamp(1.25rem, 4svh, 2.5rem);
+    row-gap: 0;
+  }
+  .home .hero h1 {
+    font-size: clamp(1.95rem, min(3.75vw, 7.3svh), 3.75rem);
+    line-height: 1.04;
+    overflow-wrap: normal;
+  }
+  .home .hero .hero-offer {
+    font-size: clamp(1.03rem, 2.9svh, 1.3rem);
+    line-height: 1.35;
+    margin-top: .75rem;
+  }
+  .home .hero .lead {
+    margin-top: .65rem;
+    font-size: clamp(.95rem, 2.55svh, 1.07rem);
+    line-height: 1.45;
+  }
+  .home .hero .actions { margin-top: 1rem; }
 }
