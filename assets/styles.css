@@ -196,7 +196,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .laura-intro { background: #f5eadc; }
 .laura-intro-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); align-items: center; gap: clamp(2rem, 8vw, 7rem); padding-block: clamp(3rem, 7vw, 6rem); }
 .laura-portrait { margin: 0 auto; width: min(90%, 360px); padding: .8rem .8rem 2rem; background: #fffaf3; transform: rotate(-3deg); box-shadow: var(--shadow); }
-.laura-portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; }
+.laura-portrait img { display: block; width: 100%; height: auto; }
 .laura-intro .button { margin-top: .75rem; }
 @media (max-width: 700px) {
   .laura-intro-layout { grid-template-columns: minmax(0, 1fr); }
