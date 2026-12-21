@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MY.letter – Post von Mylasana</title>
+  <meta name="description" content="Persönliche Gedanken, Reflexionsimpulse und Inspiration für deinen eigenen Weg. Melde dich für MY.letter, den Newsletter von Mylasana, an.">
+  <link rel="canonical" href="https://mylasana.de/myletter/">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <meta property="og:site_name" content="Mylasana">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:url" content="https://mylasana.de/myletter/">
+  <meta property="og:title" content="MY.letter – Post von Mylasana">
+  <meta property="og:description" content="Ein Moment zum Innehalten. Persönliche Impulse von Laura.">
+  <meta property="og:image" content="https://mylasana.de/assets/hero-banner.jpg">
+  <style>
+    .letter-main { padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .letter-intro { max-width: 720px; margin: 0 auto 2rem; text-align: center; }
+    .letter-intro h1 { font-size: clamp(2.3rem, 5.2vw, 4rem); line-height: 1.1; }
+    .letter-intro .lead { max-width: 620px; margin: 1.25rem auto 0; }
+    .letter-panel { max-width: 690px; margin: 0 auto; }
+    .letter-consent { text-align: center; padding: clamp(1.35rem, 4vw, 2rem); background: var(--paper); border: 1px solid var(--line); }
+    .letter-consent p { margin: 0 0 1.1rem; color: var(--muted); font-size: .9rem; }
+    .letter-consent .button { font: inherit; font-size: .9rem; cursor: pointer; }
+    .letter-form { width: 100%; margin-top: 1rem; }
+    .letter-form iframe { display: block; width: 540px; max-width: 100%; height: 305px; margin-inline: auto; border: 0; background: var(--cream); }
+    .letter-form-options { display:flex; flex-wrap:wrap; gap:.75rem 1rem; align-items:center; justify-content: center; margin-top:.75rem; font-size:.8rem; color:var(--muted); text-align:center; }
+    .letter-form-options button { background:none; border:0; color:var(--brown-dark); padding:.25rem; text-decoration:underline; font:inherit; cursor:pointer; }
+    .letter-form-options a { color:var(--brown-dark); }
+    [hidden] { display:none !important; }
+    @media (max-width: 620px) {
+      .letter-main { padding-block: 2rem 2.5rem; }
+      .letter-intro { margin-bottom: 1.4rem; }
+      .letter-form iframe { height: 420px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="/" aria-label="Mylasana Startseite"><img class="brand-logo" src="/assets/mylasana-logo.webp" alt="Mylasana by Laura"></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="nav">Menü</button>
+      <nav class="nav-links" id="nav" aria-label="Hauptnavigation">
+        <a href="/">Home</a><a href="/fuer-dich/">Für Dich</a><a href="/fuer-unternehmen/">Für Unternehmen</a><a href="/ueber-mich/">Über Laura</a><a href="/kontakt/">Kontakt</a><a class="nav-social" href="https://www.instagram.com/mylasana.bylaura/">Instagram</a><a class="nav-social" href="https://www.linkedin.com/in/laura-theweleit-669985152">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap letter-main">
+    <div class="letter-intro">
+      <p class="eyebrow my-label">MY.letter</p>
+      <h1>Lass uns in Verbindung bleiben.</h1>
+      <p class="lead">Persönliche Gedanken, Reflexionsimpulse und Inspiration für deinen eigenen Weg. Von mir für dich, direkt in dein Postfach.</p>
+    </div>
+    <div class="letter-panel">
+      <div id="letter-consent" class="letter-consent">
+        <p>Das Anmeldeformular wird von Brevo bereitgestellt. Mit einem Klick auf den Button stimmst du dem Laden des externen Formulars zu. Dabei werden technische Verbindungsdaten an Brevo und gegebenenfalls den CAPTCHA-Dienst übertragen. Weitere Informationen findest du in meiner <a class="card-link" href="/datenschutz/#newsletter">Datenschutzerklärung</a>.</p>
+        <button id="letter-load" type="button" class="button" aria-controls="letter-form" aria-expanded="false">Newsletter-Anmeldung öffnen</button>
+        <noscript><p>Du benötigst JavaScript für das eingebettete Formular. <a class="card-link" href="https://4aa90733.sibforms.com/serve/MUIFAOYbtZTV01m2SWPyUcOuteaLjE2-7WaUZBCQELOTD55svKqk21Zqt1ZktbgsyVAA4vTLsx4FMDxqkwUY2qOB4Dor3HzeiPtd5jOzdJCTI5v1oobNBWGJ_cLQ8cIFa1_44cERGyIqj9p06fHzVndpQtBP7jYpzbFhZr_lJS4xXZGlb3ZTZcCU6Qrp1_0IWVT7RLw6aM_rGHTtiA==">Zum Anmeldeformular bei Brevo</a>.</p></noscript>
+      </div>
+      <section id="letter-form" class="letter-form" aria-label="Newsletter-Anmeldeformular" hidden>
+        <iframe id="letter-frame" title="MY.letter Newsletter-Anmeldeformular" width="540" height="305" data-src="https://4aa90733.sibforms.com/v2/serve/MUIFAOYbtZTV01m2SWPyUcOuteaLjE2-7WaUZBCQELOTD55svKqk21Zqt1ZktbgsyVAA4vTLsx4FMDxqkwUY2qOB4Dor3HzeiPtd5jOzdJCTI5v1oobNBWGJ_cLQ8cIFa1_44cERGyIqj9p06fHzVndpQtBP7jYpzbFhZr_lJS4xXZGlb3ZTZcCU6Qrp1_0IWVT7RLw6aM_rGHTtiA==" frameborder="0" scrolling="auto" allowfullscreen referrerpolicy="no-referrer"></iframe>
+        <div class="letter-form-options">
+          <button type="button" id="letter-close">Externes Formular schließen</button>
+          <a href="https://4aa90733.sibforms.com/serve/MUIFAOYbtZTV01m2SWPyUcOuteaLjE2-7WaUZBCQELOTD55svKqk21Zqt1ZktbgsyVAA4vTLsx4FMDxqkwUY2qOB4Dor3HzeiPtd5jOzdJCTI5v1oobNBWGJ_cLQ8cIFa1_44cERGyIqj9p06fHzVndpQtBP7jYpzbFhZr_lJS4xXZGlb3ZTZcCU6Qrp1_0IWVT7RLw6aM_rGHTtiA==" target="_blank" rel="noopener noreferrer">Probleme mit der Anzeige? Formular separat öffnen.</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Mylasana · Laura Theweleit</span>
+      <nav class="footer-links"><a href="/kontakt/">Kontakt</a><a href="/myletter/" aria-current="page">MY.letter</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></nav>
+    </div>
+  </footer>
+  <script src="/assets/site.js"></script>
+  <script>
+    (() => {
+      const load = document.getElementById('letter-load');
+      const close = document.getElementById('letter-close');
+      const frame = document.getElementById('letter-frame');
+      const consent = document.getElementById('letter-consent');
+      const form = document.getElementById('letter-form');
+      load.addEventListener('click', () => {
+        frame.src = frame.dataset.src;
+        form.hidden = false;
+        consent.hidden = true;
+        load.setAttribute('aria-expanded', 'true');
+        frame.focus();
+      });
+      close.addEventListener('click', () => {
+        frame.removeAttribute('src');
+        form.hidden = true;
+        consent.hidden = false;
+        load.setAttribute('aria-expanded', 'false');
+        load.focus();
+      });
+    })();
+  </script>
+</body>
+</html>

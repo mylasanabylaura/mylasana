@@ -9,6 +9,7 @@ Statische Mehrseiten-Website für GitHub Pages.
 - `/fuer-unternehmen/` Angebote für Unternehmen
 - `/ueber-mich/` Über Laura und Mylasana
 - `/kontakt/` Kontakt und Kennenlerngespräch
+- `/myletter/` Newsletter-Anmeldung (Brevo)
 - `/impressum/` und `/datenschutz/` rechtliche Seiten
 
 ## Bilder ersetzen
@@ -24,3 +25,7 @@ Das Formular öffnet das lokale E-Mail-Programm und übermittelt selbst keine Da
 ## Veröffentlichung
 
 Den Inhalt dieses Ordners in die Veröffentlichungsquelle des bestehenden GitHub-Pages-Repositories übernehmen. Die enthaltene `CNAME`-Datei erhält die Domain `mylasana.de`.
+
+## Newsletter MY.letter
+
+Die neue Seite enthält das bereitgestellte Brevo-Formular in einem iFrame. Der Link ist in `myletter/index.html` hinterlegt. Externe Inhalte werden erst nach einem Klick geladen; das Formular kann auch separat geöffnet werden. Vor Veröffentlichung in Brevo bitte CAPTCHA, bestätigte Domain, Double-Opt-in, Abmeldelink und Tracking-Einstellungen überprüfen. Die Datenschutzerklärung ist als Entwurf ergänzt und muss mit den tatsächlichen Einstellungen und Verträgen abgeglichen werden.
