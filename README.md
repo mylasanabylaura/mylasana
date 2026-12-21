@@ -26,6 +26,15 @@ Das Formular öffnet das lokale E-Mail-Programm und übermittelt selbst keine Da
 
 Den Inhalt dieses Ordners in die Veröffentlichungsquelle des bestehenden GitHub-Pages-Repositories übernehmen. Die enthaltene `CNAME`-Datei erhält die Domain `mylasana.de`.
 
-## Newsletter MY.letter
+## Newsletter my.letter
 
 Die neue Seite enthält das bereitgestellte Brevo-Formular in einem iFrame. Der Link ist in `myletter/index.html` hinterlegt. Externe Inhalte werden erst nach einem Klick geladen; das Formular kann auch separat geöffnet werden. Vor Veröffentlichung in Brevo bitte CAPTCHA, bestätigte Domain, Double-Opt-in, Abmeldelink und Tracking-Einstellungen überprüfen. Die Datenschutzerklärung ist als Entwurf ergänzt und muss mit den tatsächlichen Einstellungen und Verträgen abgeglichen werden.
+
+### Vor dem Newsletter-Start prüfen
+
+- Der Datenschutzhinweis beschreibt die vorgesehene Konfiguration, nicht automatisch den aktuellen Zustand des Brevo-Kontos.
+- In Brevo anonymes E-Mail-Tracking für Kampagnen und Transaktions-E-Mails auf Ja stellen. Das allein schaltet die Erfolgsmessung nicht ab.
+- Einstellungen > Kontakte > Zustimmung zum Pixel-Tracking pro Kontakt: Ja für alle genutzten Versandkanäle; Kontakte mit unbekannter Zustimmung tracken: Nein. Keine Tracking-Einwilligung abfragen, wenn keine optionale Erfolgsmessung gewünscht ist. Prüfen, dass dies auch für Bestätigungs-E-Mails und Automatisierungen gilt. Nur notwendige Versand-/Zustelldaten ohne Einwilligung verarbeiten. Bei Nutzung von SMTP/API die jeweiligen zusätzlichen Anforderungen prüfen.
+- Vor Versand einen Testkontakt ohne Tracking-Einwilligung und den tatsächlichen Versand einschließlich Double-Opt-in prüfen.
+- Den Brevo-AVV aus den Nutzungsbedingungen dokumentieren und gegebenenfalls die Google-Cloud-Vertragsbedingungen (inkl. Data Processing Addendum) für den verwendeten unsichtbaren reCAPTCHA-v2-Schlüssel prüfen. CAPTCHA-Funktion, zugehörige Domain und tatsächliche Datenverarbeitung beim iFrame überprüfen.
+- Die Datenschutzerklärung vor Veröffentlichung auf die bestätigten Einstellungen und Vertragsverhältnisse abstimmen.

@@ -477,3 +477,5 @@ fieldset { border: 0; padding: 0; margin: 0; }
   }
   .case-figure { justify-self: end; }
 }
+/* Newsletter-Hinweis: gemeinsames Abschnitts-, Schrift- und Buttondesign */
+.newsletter-cta .newsletter-label { text-transform: none; }
